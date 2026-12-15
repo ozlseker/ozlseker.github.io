@@ -1,0 +1,10 @@
+{
+  "description": "Showcase your creative projects with a visually striking portfolio website featuring dynamic category navigation and modern grid layouts for easy browsing.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
